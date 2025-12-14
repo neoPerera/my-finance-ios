@@ -151,8 +151,10 @@ struct NestedSidebarMenuItem: View {
                             .rotationEffect(.degrees(isExpanded ? 90 : 0))
                             .animation(.easeInOut(duration: 0.2), value: isExpanded)
                     }
+                    .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(.vertical, 12)
                     .padding(.horizontal, 16)
+                    .contentShape(Rectangle())
                 }
                 .buttonStyle(PlainButtonStyle())
                 
@@ -238,8 +240,10 @@ struct SidebarMenuItem: View {
                         .frame(width: 6, height: 6)
                 }
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.vertical, isNested ? 10 : 12)
             .padding(.horizontal, isNested ? 12 : 16)
+            .contentShape(Rectangle())
             .background(
                 RoundedRectangle(cornerRadius: isNested ? 12 : 14)
                     .fill(isSelected ? color.opacity(0.1) : Color.clear)
