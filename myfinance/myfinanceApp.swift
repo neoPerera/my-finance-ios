@@ -8,10 +8,12 @@
 import SwiftUI
 
 @main
-struct myfinanceApp: App {
+struct MyFinanceApp: App {
+    private let dependencyContainer = DependencyContainer.shared
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView(authViewModel: dependencyContainer.makeAuthViewModel())
         }
     }
 }

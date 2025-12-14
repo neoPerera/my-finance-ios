@@ -1,3 +1,11 @@
+//
+//  ToastType.swift
+//  myfinance
+//
+//  Created by Chanuth Perera on 2025-12-09.
+//
+
+
 import SwiftUI
 
 enum ToastType {
